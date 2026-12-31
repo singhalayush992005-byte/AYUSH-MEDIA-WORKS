@@ -1,0 +1,6 @@
+{
+  "name": "Ayush Media Works",
+  "description": "Full-stack AI-powered digital marketing agency website for Ayush Media Works featuring SEO-optimized service pages, portfolio, blog, admin dashboard, and AMW Smart Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
